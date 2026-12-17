@@ -79,7 +79,7 @@ struct PasscodeFrostedElasticCapsuleButton<LabelContent: View>: View {
 
     @State var isPressed: Bool = false
     @State var dragOffset: CGSize = .zero
-    final class SelectionHapticHolder {
+    struct SelectionHapticHolder {
         let generator = UISelectionFeedbackGenerator()
     }
     @State var selectionHapticHolder = SelectionHapticHolder()
