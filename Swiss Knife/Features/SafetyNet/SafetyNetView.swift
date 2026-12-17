@@ -309,6 +309,13 @@ struct SafetySnapshotDetailView: View {
         safety.snapshot(withID: snapshotID)
     }
 
+    private func formatDate(_ date: Date) -> String {
+        let formatter = DateFormatter()
+        formatter.dateStyle = .short
+        formatter.timeStyle = .short
+        return formatter.string(from: date)
+    }
+
     var body: some View {
         List {
             if let snapshot {
