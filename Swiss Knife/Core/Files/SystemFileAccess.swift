@@ -2,7 +2,7 @@ import Foundation
 
 
 
-enum SystemFileAccess {
+nonisolated enum SystemFileAccess {
     static func withAccess<T>(
         engine: ExploitEngine,
         targetPath: String,

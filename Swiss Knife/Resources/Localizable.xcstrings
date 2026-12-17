@@ -582122,6 +582122,3321 @@
           }
         }
       }
+    },
+    "%@ — %@ (%@ файлов).": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ — %@ (%@ files)."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ — %@ (%@ файлов)."
+          }
+        }
+      }
+    },
+    "%@ — доступно модулей: %@ из %@.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ — available modules: %@ of %@."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ — доступно модулей: %@ из %@."
+          }
+        }
+      }
+    },
+    "JSON со списком снимков и путями изменённых файлов": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "JSON with snapshot list and modified file paths"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "JSON со списком снимков и путями изменённых файлов"
+          }
+        }
+      }
+    },
+    "QR-код и ссылка содержат настройки пресета. Для переноса шрифта, темы код-пароля и обоев поделитесь файлом .swissprofile.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The QR code and link contain preset settings. To transfer the font, passcode theme, and wallpapers, share the .swissprofile file."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "QR-код и ссылка содержат настройки пресета. Для переноса шрифта, темы код-пароля и обоев поделитесь файлом .swissprofile."
+          }
+        }
+      }
+    },
+    "QR-код не помещается": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "QR code does not fit"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "QR-код не помещается"
+          }
+        }
+      }
+    },
+    "QR-код пресета": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Preset QR code"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "QR-код пресета"
+          }
+        }
+      }
+    },
+    "Respring": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Respring"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Respring"
+          }
+        }
+      }
+    },
+    "Respring запущен.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Respring started."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Respring запущен."
+          }
+        }
+      }
+    },
+    "Safety Net — откат изменений": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Safety Net — Rollback"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Safety Net — откат изменений"
+          }
+        }
+      }
+    },
+    "Автор (необязательно)": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Author (optional)"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Автор (необязательно)"
+          }
+        }
+      }
+    },
+    "Без автора": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No author"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Без автора"
+          }
+        }
+      }
+    },
+    "Будут восстановлены оригиналы всех системных файлов из самых ранних снимков Safety Net, а созданные модификациями файлы будут удалены. После отката рекомендуется выполнить Respring.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The originals of all system files from the earliest Safety Net snapshots will be restored, and files created by modifications will be removed. Respring is recommended after rollback."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Будут восстановлены оригиналы всех системных файлов из самых ранних снимков Safety Net, а созданные модификациями файлы будут удалены. После отката рекомендуется выполнить Respring."
+          }
+        }
+      }
+    },
+    "Был до изменения": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Existed before change"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Был до изменения"
+          }
+        }
+      }
+    },
+    "Быстрые действия": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quick actions"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Быстрые действия"
+          }
+        }
+      }
+    },
+    "В архиве нет файла profile.json.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The archive does not contain profile.json."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "В архиве нет файла profile.json."
+          }
+        }
+      }
+    },
+    "В пресет попадут: языки приложения и код-пароля, текст подписи экрана блокировки, выбранные икон-темы с файлами, последний применённый шрифт, а также самые свежие файлы .passthm и .tendies из папки приложения.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The preset will include app and passcode languages, lock screen footnote text, selected icon themes with files, the last applied font, and the newest .passthm and .tendies files from the app folder."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "В пресет попадут: языки приложения и код-пароля, текст подписи экрана блокировки, выбранные икон-темы с файлами, последний применённый шрифт, а также самые свежие файлы .passthm и .tendies из папки приложения."
+          }
+        }
+      }
+    },
+    "В приложении «Команды» (iOS 16+) доступны действия «Применить пресет Swiss Knife» и «Respring Swiss Knife».": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The Shortcuts app (iOS 16+) provides \"Apply Swiss Knife Preset\" and \"Swiss Knife Respring\" actions."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "В приложении «Команды» (iOS 16+) доступны действия «Применить пресет Swiss Knife» и «Respring Swiss Knife»."
+          }
+        }
+      }
+    },
+    "Введите название пресета.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enter a preset name."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Введите название пресета."
+          }
+        }
+      }
+    },
+    "Вернуть оригиналы из самых ранних снимков": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Restore originals from the earliest snapshots"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Вернуть оригиналы из самых ранних снимков"
+          }
+        }
+      }
+    },
+    "Вернуть файлы к состоянию до этой операции": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Return files to the state before this operation"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Вернуть файлы к состоянию до этой операции"
+          }
+        }
+      }
+    },
+    "Возможно, он был удалён.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "It may have been deleted."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Возможно, он был удалён."
+          }
+        }
+      }
+    },
+    "Возможно, он уже удалён или история очищена.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "It may already be deleted or the history was cleared."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Возможно, он уже удалён или история очищена."
+          }
+        }
+      }
+    },
+    "Восстановление файлов из снимка...": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Restoring files from snapshot..."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Восстановление файлов из снимка..."
+          }
+        }
+      }
+    },
+    "Восстановлено файлов: %@, удалено созданных файлов: %@.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Files restored: %@, created files removed: %@."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Восстановлено файлов: %@, удалено созданных файлов: %@."
+          }
+        }
+      }
+    },
+    "Восстановлено: %@, удалено: %@, ошибок: %@.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Restored: %@, removed: %@, errors: %@."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Восстановлено: %@, удалено: %@, ошибок: %@."
+          }
+        }
+      }
+    },
+    "Все резервные копии на месте (%@ снимков).": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "All backups are in place (%@ snapshots)."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Все резервные копии на месте (%@ снимков)."
+          }
+        }
+      }
+    },
+    "Все снимки и резервные копии Safety Net будут удалены. Это не откатывает уже применённые изменения.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "All Safety Net snapshots and backups will be deleted. This does not roll back changes already applied."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Все снимки и резервные копии Safety Net будут удалены. Это не откатывает уже применённые изменения."
+          }
+        }
+      }
+    },
+    "Все шаги выполнены успешно.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "All steps completed successfully."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Все шаги выполнены успешно."
+          }
+        }
+      }
+    },
+    "Выбранные икон-темы и файлы темы": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Selected icon themes and theme files"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Выбранные икон-темы и файлы темы"
+          }
+        }
+      }
+    },
+    "Выбрать файл пресета из «Файлов»": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choose a preset file from Files"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Выбрать файл пресета из «Файлов»"
+          }
+        }
+      }
+    },
+    "Движок %@ не поддерживает замену системных шрифтов.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Engine %@ does not support system font replacement."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Движок %@ не поддерживает замену системных шрифтов."
+          }
+        }
+      }
+    },
+    "Детали снимка": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Snapshot details"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Детали снимка"
+          }
+        }
+      }
+    },
+    "Доступно: %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Available: %@"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Доступно: %@"
+          }
+        }
+      }
+    },
+    "Загрузка пресета по ссылке...": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Downloading preset from link..."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Загрузка пресета по ссылке..."
+          }
+        }
+      }
+    },
+    "Замена системного шрифта": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "System font replacement"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Замена системного шрифта"
+          }
+        }
+      }
+    },
+    "Заметка": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Note"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Заметка"
+          }
+        }
+      }
+    },
+    "Заметка (необязательно)": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Note (optional)"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Заметка (необязательно)"
+          }
+        }
+      }
+    },
+    "Занято снимками": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Used by snapshots"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Занято снимками"
+          }
+        }
+      }
+    },
+    "Занято: %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Used: %@"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Занято: %@"
+          }
+        }
+      }
+    },
+    "Изменение обоев": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wallpaper change"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Изменение обоев"
+          }
+        }
+      }
+    },
+    "Изменение подписи экрана блокировки": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lock screen footnote change"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Изменение подписи экрана блокировки"
+          }
+        }
+      }
+    },
+    "Изменение системных файлов": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "System files change"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Изменение системных файлов"
+          }
+        }
+      }
+    },
+    "Изменение темы код-пароля": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Passcode theme change"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Изменение темы код-пароля"
+          }
+        }
+      }
+    },
+    "Икон-темы": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Icon themes"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Икон-темы"
+          }
+        }
+      }
+    },
+    "Икон-темы из пресета не найдены на устройстве.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Icon themes from the preset were not found on this device."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Икон-темы из пресета не найдены на устройстве."
+          }
+        }
+      }
+    },
+    "Икон-темы копируются вместе с PNG-файлами. Шрифт берётся из последнего применения в «Системный шрифт». Файлы .passthm и .tendies — самые свежие в папке приложения.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Icon themes are copied with their PNG files. The font is taken from the last application in System Font. The .passthm and .tendies files are the newest ones in the app folder."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Икон-темы копируются вместе с PNG-файлами. Шрифт берётся из последнего применения в «Системный шрифт». Файлы .passthm и .tendies — самые свежие в папке приложения."
+          }
+        }
+      }
+    },
+    "Икон-темы применены (тем: %@).": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Icon themes applied (themes: %@)."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Икон-темы применены (тем: %@)."
+          }
+        }
+      }
+    },
+    "Икон-темы применены.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Icon themes applied."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Икон-темы применены."
+          }
+        }
+      }
+    },
+    "Икон-темы: %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Icon themes: %@"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Икон-темы: %@"
+          }
+        }
+      }
+    },
+    "Импорт": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Import"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Импорт"
+          }
+        }
+      }
+    },
+    "Импортирован пресет «%@» из QR-кода.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Imported preset “%@” from QR code."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Импортирован пресет «%@» из QR-кода."
+          }
+        }
+      }
+    },
+    "Импортирован пресет «%@».": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Imported preset “%@”."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Импортирован пресет «%@»."
+          }
+        }
+      }
+    },
+    "Импортированный пресет": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Imported preset"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Импортированный пресет"
+          }
+        }
+      }
+    },
+    "Импортировать .swissprofile": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Import .swissprofile"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Импортировать .swissprofile"
+          }
+        }
+      }
+    },
+    "Имя или ID пресета": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Preset name or ID"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Имя или ID пресета"
+          }
+        }
+      }
+    },
+    "История снимков": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Snapshot history"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "История снимков"
+          }
+        }
+      }
+    },
+    "История снимков очищена.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Snapshot history cleared."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "История снимков очищена."
+          }
+        }
+      }
+    },
+    "Каждый снимок хранит оригиналы файлов до изменения и создаётся автоматически.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Each snapshot stores original files before modification and is created automatically."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Каждый снимок хранит оригиналы файлов до изменения и создаётся автоматически."
+          }
+        }
+      }
+    },
+    "Каталог доступен для записи.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Directory is writable."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Каталог доступен для записи."
+          }
+        }
+      }
+    },
+    "Локальное хранилище резервных копий Safety Net.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Local Safety Net backup storage."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Локальное хранилище резервных копий Safety Net."
+          }
+        }
+      }
+    },
+    "Мои пресеты": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "My presets"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Мои пресеты"
+          }
+        }
+      }
+    },
+    "Нажмите на пресет, чтобы применить его, поделиться файлом, показать QR-код или скопировать deep link.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tap a preset to apply it, share its file, show a QR code, or copy its deep link."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Нажмите на пресет, чтобы применить его, поделиться файлом, показать QR-код или скопировать deep link."
+          }
+        }
+      }
+    },
+    "Название и автор": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Name and author"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Название и автор"
+          }
+        }
+      }
+    },
+    "Название пресета": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Preset name"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Название пресета"
+          }
+        }
+      }
+    },
+    "Настройте икон-темы, шрифт, подпись и обои, затем сохраните текущий набор как пресет — его можно будет применить одной кнопкой или через Команды.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Configure icon themes, font, footnote, and wallpapers, then save the current set as a preset — it can be applied with one tap or via Shortcuts."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Настройте икон-темы, шрифт, подпись и обои, затем сохраните текущий набор как пресет — его можно будет применить одной кнопкой или через Команды."
+          }
+        }
+      }
+    },
+    "Не удалось выбрать файл: %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Failed to select file: %@"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Не удалось выбрать файл: %@"
+          }
+        }
+      }
+    },
+    "Не удалось записать подпись в системные файлы.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Failed to write the footnote to system files."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Не удалось записать подпись в системные файлы."
+          }
+        }
+      }
+    },
+    "Не удалось импортировать пресет: %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Failed to import preset: %@"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Не удалось импортировать пресет: %@"
+          }
+        }
+      }
+    },
+    "Не удалось прочитать файл шрифта: %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Failed to read font file: %@"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Не удалось прочитать файл шрифта: %@"
+          }
+        }
+      }
+    },
+    "Не удалось скачать пресет по ссылке.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Failed to download preset from the link."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Не удалось скачать пресет по ссылке."
+          }
+        }
+      }
+    },
+    "Не удалось экспортировать журнал Safety Net.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Failed to export Safety Net log."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Не удалось экспортировать журнал Safety Net."
+          }
+        }
+      }
+    },
+    "Не удалось экспортировать пресет: %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Failed to export preset: %@"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Не удалось экспортировать пресет: %@"
+          }
+        }
+      }
+    },
+    "Некорректная ссылка импорта пресета.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Invalid preset import link."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Некорректная ссылка импорта пресета."
+          }
+        }
+      }
+    },
+    "Неподдерживаемая версия пресета.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unsupported preset version."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Неподдерживаемая версия пресета."
+          }
+        }
+      }
+    },
+    "Нет доступа для записи: %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No write access: %@"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Нет доступа для записи: %@"
+          }
+        }
+      }
+    },
+    "Нечего восстанавливать.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nothing to restore."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Нечего восстанавливать."
+          }
+        }
+      }
+    },
+    "Новый пресет": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "New preset"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Новый пресет"
+          }
+        }
+      }
+    },
+    "О пресете": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "About preset"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "О пресете"
+          }
+        }
+      }
+    },
+    "Обновлён: %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Updated: %@"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Обновлён: %@"
+          }
+        }
+      }
+    },
+    "Обои (.tendies)": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wallpapers (.tendies)"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Обои (.tendies)"
+          }
+        }
+      }
+    },
+    "Оригиналы хранятся локально и не отправляются в сеть.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Originals are stored locally and are not sent over the network."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Оригиналы хранятся локально и не отправляются в сеть."
+          }
+        }
+      }
+    },
+    "Откат всех изменений...": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rolling back all changes..."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Откат всех изменений..."
+          }
+        }
+      }
+    },
+    "Откатить": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Roll back"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Откатить"
+          }
+        }
+      }
+    },
+    "Откатить все изменения": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Roll back all changes"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Откатить все изменения"
+          }
+        }
+      }
+    },
+    "Откатить все изменения?": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Roll back all changes?"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Откатить все изменения?"
+          }
+        }
+      }
+    },
+    "Откатить всё": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Roll back all"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Откатить всё"
+          }
+        }
+      }
+    },
+    "Откатить этот снимок": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Roll back this snapshot"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Откатить этот снимок"
+          }
+        }
+      }
+    },
+    "Откатить этот снимок?": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Roll back this snapshot?"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Откатить этот снимок?"
+          }
+        }
+      }
+    },
+    "Отсканируйте QR-код камерой iPhone — Swiss Knife импортирует и применит настройки пресета. Вложенные файлы (шрифт, .passthm, .tendies) в QR не входят — для них отправьте файл .swissprofile.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scan the QR code with the iPhone camera — Swiss Knife will import and apply the preset settings. Attached files (font, .passthm, .tendies) are not included in the QR code — share the .swissprofile file for those."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Отсканируйте QR-код камерой iPhone — Swiss Knife импортирует и применит настройки пресета. Вложенные файлы (шрифт, .passthm, .tendies) в QR не входят — для них отправьте файл .swissprofile."
+          }
+        }
+      }
+    },
+    "Очистить историю Safety Net?": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clear Safety Net history?"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Очистить историю Safety Net?"
+          }
+        }
+      }
+    },
+    "Очистить историю снимков": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clear snapshot history"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Очистить историю снимков"
+          }
+        }
+      }
+    },
+    "Очистка подписи": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clear footnote"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Очистка подписи"
+          }
+        }
+      }
+    },
+    "Перезапускает интерфейс SpringBoard.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Restarts the SpringBoard interface."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Перезапускает интерфейс SpringBoard."
+          }
+        }
+      }
+    },
+    "Перезапустить интерфейс SpringBoard": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Restart SpringBoard interface"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Перезапустить интерфейс SpringBoard"
+          }
+        }
+      }
+    },
+    "Перенос настроек на другое устройство сканированием": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Transfer settings to another device by scanning"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Перенос настроек на другое устройство сканированием"
+          }
+        }
+      }
+    },
+    "Повреждено или отсутствует файлов: %@, несовпадений размера: %@.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Missing or corrupted files: %@, size mismatches: %@."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Повреждено или отсутствует файлов: %@, несовпадений размера: %@."
+          }
+        }
+      }
+    },
+    "Поделиться файлом .swissprofile": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Share .swissprofile file"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Поделиться файлом .swissprofile"
+          }
+        }
+      }
+    },
+    "Подпись применена частично. Попробуйте повторить позже.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Footnote partially applied. Try again later."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Подпись применена частично. Попробуйте повторить позже."
+          }
+        }
+      }
+    },
+    "Подпись экрана блокировки применена.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lock screen footnote applied."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Подпись экрана блокировки применена."
+          }
+        }
+      }
+    },
+    "Показать QR-код": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show QR code"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Показать QR-код"
+          }
+        }
+      }
+    },
+    "Последние обои (.tendies)": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Latest wallpapers (.tendies)"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Последние обои (.tendies)"
+          }
+        }
+      }
+    },
+    "Последний применённый системный шрифт": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Last applied system font"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Последний применённый системный шрифт"
+          }
+        }
+      }
+    },
+    "Последний снимок": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Latest snapshot"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Последний снимок"
+          }
+        }
+      }
+    },
+    "Последняя тема код-пароля (.passthm)": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Latest passcode theme (.passthm)"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Последняя тема код-пароля (.passthm)"
+          }
+        }
+      }
+    },
+    "Пресет": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Preset"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Пресет"
+          }
+        }
+      }
+    },
+    "Пресет «%@» применён с ошибками: %@.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Preset “%@” applied with errors: %@."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Пресет «%@» применён с ошибками: %@."
+          }
+        }
+      }
+    },
+    "Пресет «%@» применён.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Preset “%@” applied."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Пресет «%@» применён."
+          }
+        }
+      }
+    },
+    "Пресет из QR-кода": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "QR code preset"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Пресет из QR-кода"
+          }
+        }
+      }
+    },
+    "Пресет не найден": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Preset not found"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Пресет не найден"
+          }
+        }
+      }
+    },
+    "Пресет не найден в Swiss Knife.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Preset not found in Swiss Knife."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Пресет не найден в Swiss Knife."
+          }
+        }
+      }
+    },
+    "Пресет не найден на этом устройстве.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Preset not found on this device."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Пресет не найден на этом устройстве."
+          }
+        }
+      }
+    },
+    "Пресет слишком большой для QR-кода. Поделитесь файлом .swissprofile или уменьшите количество икон-тем и длину заметки.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The preset is too large for a QR code. Share the .swissprofile file or reduce the number of icon themes and note length."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Пресет слишком большой для QR-кода. Поделитесь файлом .swissprofile или уменьшите количество икон-тем и длину заметки."
+          }
+        }
+      }
+    },
+    "Пресет хранит настройки и вложенные файлы: икон-темы, шрифт, подпись, тему код-пароля и обои.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A preset stores settings and attached files: icon themes, font, footnote, passcode theme, and wallpapers."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Пресет хранит настройки и вложенные файлы: икон-темы, шрифт, подпись, тему код-пароля и обои."
+          }
+        }
+      }
+    },
+    "Пресетов пока нет": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No presets yet"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Пресетов пока нет"
+          }
+        }
+      }
+    },
+    "Пресеты и профили": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Presets and profiles"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Пресеты и профили"
+          }
+        }
+      }
+    },
+    "Применение": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apply"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Применение"
+          }
+        }
+      }
+    },
+    "Применение икон-тем": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Applying icon themes"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Применение икон-тем"
+          }
+        }
+      }
+    },
+    "Применение пресета «%@»...": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Applying preset “%@”..."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Применение пресета «%@»..."
+          }
+        }
+      }
+    },
+    "Примените любую модификацию — Safety Net сохранит оригиналы изменённых файлов, и они появятся здесь.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apply any modification — Safety Net will save the originals of changed files and they will appear here."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Примените любую модификацию — Safety Net сохранит оригиналы изменённых файлов, и они появятся здесь."
+          }
+        }
+      }
+    },
+    "Применить все сохранённые настройки и файлы": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apply all saved settings and files"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Применить все сохранённые настройки и файлы"
+          }
+        }
+      }
+    },
+    "Применить пресет": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apply preset"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Применить пресет"
+          }
+        }
+      }
+    },
+    "Применить пресет Swiss Knife": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apply Swiss Knife preset"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Применить пресет Swiss Knife"
+          }
+        }
+      }
+    },
+    "Применяет сохранённый пресет Swiss Knife: икон-темы, шрифт, подпись, язык и вложенные файлы.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Applies a saved Swiss Knife preset: icon themes, font, footnote, language, and attached files."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Применяет сохранённый пресет Swiss Knife: икон-темы, шрифт, подпись, язык и вложенные файлы."
+          }
+        }
+      }
+    },
+    "Проверить состояние Safety Net": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Check Safety Net health"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Проверить состояние Safety Net"
+          }
+        }
+      }
+    },
+    "Проверка состояния": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Health check"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Проверка состояния"
+          }
+        }
+      }
+    },
+    "Проверка хранилища, целостности копий и свободного места": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Checks storage, backup integrity, and free space"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Проверка хранилища, целостности копий и свободного места"
+          }
+        }
+      }
+    },
+    "Профили": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Profiles"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Профили"
+          }
+        }
+      }
+    },
+    "Профиль не найден.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Profile not found."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Профиль не найден."
+          }
+        }
+      }
+    },
+    "Пустой пресет": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Empty preset"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Пустой пресет"
+          }
+        }
+      }
+    },
+    "Разрешены только HTTPS-ссылки на пресеты.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Only HTTPS links to presets are allowed."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Разрешены только HTTPS-ссылки на пресеты."
+          }
+        }
+      }
+    },
+    "Резервная копия файла не найдена.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "File backup not found."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Резервная копия файла не найдена."
+          }
+        }
+      }
+    },
+    "Резервные копии этого снимка будут удалены без восстановления файлов.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Backups of this snapshot will be deleted without restoring files."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Резервные копии этого снимка будут удалены без восстановления файлов."
+          }
+        }
+      }
+    },
+    "Результат": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Result"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Результат"
+          }
+        }
+      }
+    },
+    "Результат отката": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rollback result"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Результат отката"
+          }
+        }
+      }
+    },
+    "Результат применения": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apply result"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Результат применения"
+          }
+        }
+      }
+    },
+    "Свободное место": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Free space"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Свободное место"
+          }
+        }
+      }
+    },
+    "Сводка": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Summary"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Сводка"
+          }
+        }
+      }
+    },
+    "Системные файлы": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "System files"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Системные файлы"
+          }
+        }
+      }
+    },
+    "Скопировать deep link": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copy deep link"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Скопировать deep link"
+          }
+        }
+      }
+    },
+    "Снимки создаются автоматически перед записью в системные файлы. Нажмите на снимок, чтобы откатить его или удалить.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Snapshots are created automatically before writing system files. Tap a snapshot to roll it back or delete it."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Снимки создаются автоматически перед записью в системные файлы. Нажмите на снимок, чтобы откатить его или удалить."
+          }
+        }
+      }
+    },
+    "Снимков пока нет": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No snapshots yet"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Снимков пока нет"
+          }
+        }
+      }
+    },
+    "Снимков пока нет — они создаются автоматически перед изменением системных файлов.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No snapshots yet — they are created automatically before modifying system files."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Снимков пока нет — они создаются автоматически перед изменением системных файлов."
+          }
+        }
+      }
+    },
+    "Снимков: %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Snapshots: %@"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Снимков: %@"
+          }
+        }
+      }
+    },
+    "Снимок": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Snapshot"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Снимок"
+          }
+        }
+      }
+    },
+    "Снимок не найден": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Snapshot not found"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Снимок не найден"
+          }
+        }
+      }
+    },
+    "Содержимое": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Contents"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Содержимое"
+          }
+        }
+      }
+    },
+    "Создан: %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Created: %@"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Создан: %@"
+          }
+        }
+      }
+    },
+    "Создать .swissprofile из текущих настроек и файлов": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Create a .swissprofile from current settings and files"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Создать .swissprofile из текущих настроек и файлов"
+          }
+        }
+      }
+    },
+    "Сохранено пресетов: %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Saved presets: %@"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Сохранено пресетов: %@"
+          }
+        }
+      }
+    },
+    "Сохранить текущий набор как пресет": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Save current set as preset"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Сохранить текущий набор как пресет"
+          }
+        }
+      }
+    },
+    "Сохранён пресет «%@».": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Saved preset “%@”."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Сохранён пресет «%@»."
+          }
+        }
+      }
+    },
+    "Ссылка скопирована": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Link copied"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ссылка скопирована"
+          }
+        }
+      }
+    },
+    "Также можно открыть файл .swissprofile из «Файлов» или AirDrop, отсканировать QR-код камерой iPhone либо открыть ссылку swissknife://preset/import?url=…": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "You can also open a .swissprofile file from Files or AirDrop, scan a QR code with the iPhone camera, or open a swissknife://preset/import?url=… link."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Также можно открыть файл .swissprofile из «Файлов» или AirDrop, отсканировать QR-код камерой iPhone либо открыть ссылку swissknife://preset/import?url=…"
+          }
+        }
+      }
+    },
+    "Текст подписи экрана блокировки": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lock screen footnote text"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Текст подписи экрана блокировки"
+          }
+        }
+      }
+    },
+    "Текст сохранён, но движок %@ не поддерживает запись подписи.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Text saved, but engine %@ does not support writing the footnote."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Текст сохранён, но движок %@ не поддерживает запись подписи."
+          }
+        }
+      }
+    },
+    "Текущая конфигурация": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Current configuration"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Текущая конфигурация"
+          }
+        }
+      }
+    },
+    "Текущий движок": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Current engine"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Текущий движок"
+          }
+        }
+      }
+    },
+    "Текущий движок: %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Current engine: %@"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Текущий движок: %@"
+          }
+        }
+      }
+    },
+    "Тема код-пароля (.passthm)": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Passcode theme (.passthm)"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Тема код-пароля (.passthm)"
+          }
+        }
+      }
+    },
+    "Удалить все резервные копии Safety Net": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Delete all Safety Net backups"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Удалить все резервные копии Safety Net"
+          }
+        }
+      }
+    },
+    "Удалить пресет": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Delete preset"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Удалить пресет"
+          }
+        }
+      }
+    },
+    "Удалить пресет?": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Delete preset?"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Удалить пресет?"
+          }
+        }
+      }
+    },
+    "Удалить профиль и его вложенные файлы": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Delete the profile and its attached files"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Удалить профиль и его вложенные файлы"
+          }
+        }
+      }
+    },
+    "Удалить резервные копии без восстановления": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Delete backups without restoring"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Удалить резервные копии без восстановления"
+          }
+        }
+      }
+    },
+    "Удалить снимок": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Delete snapshot"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Удалить снимок"
+          }
+        }
+      }
+    },
+    "Удалить снимок?": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Delete snapshot?"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Удалить снимок?"
+          }
+        }
+      }
+    },
+    "Упаковать пресет с файлами и открыть меню «Поделиться»": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Package the preset with files and open the share sheet"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Упаковать пресет с файлами и открыть меню «Поделиться»"
+          }
+        }
+      }
+    },
+    "Успешно: %@, с ошибками: %@.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Successful: %@, failed: %@."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Успешно: %@, с ошибками: %@."
+          }
+        }
+      }
+    },
+    "Установлен язык: %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Language set: %@"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Установлен язык: %@"
+          }
+        }
+      }
+    },
+    "Файл всё ещё существует после удаления.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The file still exists after removal."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Файл всё ещё существует после удаления."
+          }
+        }
+      }
+    },
+    "Файл обоев отсутствует в пресете.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wallpaper file is missing from the preset."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Файл обоев отсутствует в пресете."
+          }
+        }
+      }
+    },
+    "Файл передан в модуль код-пароля: %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "File passed to the passcode module: %@"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Файл передан в модуль код-пароля: %@"
+          }
+        }
+      }
+    },
+    "Файл передан в модуль обоев: %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "File passed to the wallpaper module: %@"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Файл передан в модуль обоев: %@"
+          }
+        }
+      }
+    },
+    "Файл пресета и вложенные в него копии шрифта, темы и обоев будут удалены. Системные настройки останутся как есть.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The preset file and its copies of the font, theme, and wallpapers will be deleted. System settings will remain unchanged."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Файл пресета и вложенные в него копии шрифта, темы и обоев будут удалены. Системные настройки останутся как есть."
+          }
+        }
+      }
+    },
+    "Файл пресета слишком большой.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Preset file is too large."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Файл пресета слишком большой."
+          }
+        }
+      }
+    },
+    "Файл создан изменением": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "File created by modification"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Файл создан изменением"
+          }
+        }
+      }
+    },
+    "Файл темы код-пароля отсутствует в пресете.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Passcode theme file is missing from the preset."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Файл темы код-пароля отсутствует в пресете."
+          }
+        }
+      }
+    },
+    "Файл шрифта отсутствует в пресете.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Font file is missing from the preset."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Файл шрифта отсутствует в пресете."
+          }
+        }
+      }
+    },
+    "Файл шрифта повреждён или не поддерживается.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Font file is damaged or unsupported."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Файл шрифта повреждён или не поддерживается."
+          }
+        }
+      }
+    },
+    "Файлов в снимке: %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Files in snapshot: %@"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Файлов в снимке: %@"
+          }
+        }
+      }
+    },
+    "Файлы из снимка будут возвращены к состоянию до операции. После отката рекомендуется выполнить Respring.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Files from the snapshot will be returned to their pre-operation state. Respring is recommended after rollback."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Файлы из снимка будут возвращены к состоянию до операции. После отката рекомендуется выполнить Respring."
+          }
+        }
+      }
+    },
+    "Файлы откатываются через доступ текущего движка эксплойта.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Files are rolled back using the current exploit engine's access."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Файлы откатываются через доступ текущего движка эксплойта."
+          }
+        }
+      }
+    },
+    "Файлы: .swissprofile": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Files: .swissprofile"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Файлы: .swissprofile"
+          }
+        }
+      }
+    },
+    "Хранилище снимков": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Snapshot storage"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Хранилище снимков"
+          }
+        }
+      }
+    },
+    "Целостность снимков": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Snapshot integrity"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Целостность снимков"
+          }
+        }
+      }
+    },
+    "Что сохранится": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "What will be saved"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Что сохранится"
+          }
+        }
+      }
+    },
+    "Шрифт применён (файлов: %@).": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Font applied (files: %@)."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Шрифт применён (файлов: %@)."
+          }
+        }
+      }
+    },
+    "Экспортировать журнал": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Export log"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Экспортировать журнал"
+          }
+        }
+      }
+    },
+    "Экспортируйте пресет в файл, отправьте по AirDrop или поделитесь по ссылке / QR-коду.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Export the preset to a file, send it via AirDrop, or share it via link / QR code."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Экспортируйте пресет в файл, отправьте по AirDrop или поделитесь по ссылке / QR-коду."
+          }
+        }
+      }
+    },
+    "Язык код-пароля: %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Passcode language: %@"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Язык код-пароля: %@"
+          }
+        }
+      }
+    },
+    "Язык приложения не изменён.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "App language unchanged."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Язык приложения не изменён."
+          }
+        }
+      }
+    },
+    "Язык приложения: %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "App language: %@"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Язык приложения: %@"
+          }
+        }
+      }
+    },
+    "Язык применится сразу, икон-темы, шрифт и подпись — через текущий движок эксплойта. Файлы .passthm и .tendies будут переданы в соответствующие модули для применения. После системных изменений автоматически выполняется Respring.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Language applies immediately; icon themes, font, and footnote use the current exploit engine. .passthm and .tendies files will be passed to their modules for application. Respring runs automatically after system changes."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Язык применится сразу, икон-темы, шрифт и подпись — через текущий движок эксплойта. Файлы .passthm и .tendies будут переданы в соответствующие модули для применения. После системных изменений автоматически выполняется Respring."
+          }
+        }
+      }
+    },
+    "Языки приложения и код-пароля": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "App and passcode languages"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Языки приложения и код-пароля"
+          }
+        }
+      }
+    },
+    "…и ещё ошибок: %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "…and %@ more errors"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "…и ещё ошибок: %@"
+          }
+        }
+      }
     }
   },
   "version": "1.0"

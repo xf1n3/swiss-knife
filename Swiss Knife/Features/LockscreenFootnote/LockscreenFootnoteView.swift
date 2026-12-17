@@ -142,6 +142,13 @@ private enum FootnoteBackups {
 
     static func backupIfNeeded(targetPath: String, accessPath: String) throws {
         let fm = FileManager.default
+        SafetyNetStore.captureBeforeWrite(
+            targetPath: targetPath,
+            accessPath: accessPath,
+            feature: .footnote,
+            engine: nil,
+            title: L("Подпись экрана блокировки")
+        )
         guard fm.fileExists(atPath: accessPath) else { return }
         let backupURL = directory.appendingPathComponent(targetPath.replacingOccurrences(of: "/", with: "_"))
         if fm.fileExists(atPath: backupURL.path),

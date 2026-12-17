@@ -119,6 +119,14 @@ Swiss Knife is structured into several robust architectural layers:
 
 ---
 
+## Safety Net & Presets
+
+- **Safety Net**: automatic snapshots of system files before modifications, per-snapshot and full rollback, integrity/free-space health check, and JSON log export. Snapshots are stored locally in `Application Support/SwissKnife/SafetyNet`.
+- **Presets & Profiles**: save the current setup (app/passcode languages, lock-screen footnote, icon themes with PNG files, last applied font, newest `.passthm` and `.tendies` files) as a `.swissprofile` archive; apply it with one tap, share it as a file, copy a deep link or show a QR code.
+- **Deep links**: `swissknife://preset/apply?id=<UUID>`, `swissknife://preset/import?url=<HTTPS>`, `swissknife://respring`.
+- **Shortcuts / App Intents (iOS 16+)**: “Apply Swiss Knife preset” and “Swiss Knife Respring”.
+- **CI**: `.github/workflows/build_ipa.yml` builds an unsigned `SwissKnife.ipa` on GitHub Actions (macOS runner).
+
 ## License
 Swiss Knife is released under the **GNU Affero General Public License v3.0** — see [`LICENSE`](LICENSE).
 
