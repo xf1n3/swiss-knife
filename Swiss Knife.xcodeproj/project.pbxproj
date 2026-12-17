@@ -61,6 +61,9 @@
 			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
 			membershipExceptions = (
 				App/Info.plist,
+				Exploits/Hotd0g/LICENSE,
+				Exploits/PosterRestore/LICENSE,
+				Exploits/WorseQuery/LICENSE,
 			);
 			target = CC1C8B382F71DF9C00206982 /* Swiss Knife */;
 		};
