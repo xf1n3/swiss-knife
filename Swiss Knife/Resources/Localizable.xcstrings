@@ -583551,23 +583551,6 @@
         }
       }
     },
-    "Откатить все изменения?": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Roll back all changes?"
-          }
-        },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Откатить все изменения?"
-          }
-        }
-      }
-    },
     "Откатить всё": {
       "extractionState": "manual",
       "localizations": {
@@ -583598,23 +583581,6 @@
           "stringUnit": {
             "state": "translated",
             "value": "Откатить этот снимок"
-          }
-        }
-      }
-    },
-    "Откатить этот снимок?": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Roll back this snapshot?"
-          }
-        },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Откатить этот снимок?"
           }
         }
       }
@@ -584860,23 +584826,6 @@
         }
       }
     },
-    "Удалить пресет?": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Delete preset?"
-          }
-        },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Удалить пресет?"
-          }
-        }
-      }
-    },
     "Удалить профиль и его вложенные файлы": {
       "extractionState": "manual",
       "localizations": {
@@ -584924,23 +584873,6 @@
           "stringUnit": {
             "state": "translated",
             "value": "Удалить снимок"
-          }
-        }
-      }
-    },
-    "Удалить снимок?": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Delete snapshot?"
-          }
-        },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Удалить снимок?"
           }
         }
       }
@@ -585434,6 +585366,74 @@
           "stringUnit": {
             "state": "translated",
             "value": "…и ещё ошибок: %@"
+          }
+        }
+      }
+    },
+    "Точно откатить все изменения?": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Roll back all changes?"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Точно откатить все изменения?"
+          }
+        }
+      }
+    },
+    "Точно откатить этот снимок?": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Roll back this snapshot?"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Точно откатить этот снимок?"
+          }
+        }
+      }
+    },
+    "Точно удалить пресет?": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Delete preset?"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Точно удалить пресет?"
+          }
+        }
+      }
+    },
+    "Точно удалить снимок?": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Delete snapshot?"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Точно удалить снимок?"
           }
         }
       }

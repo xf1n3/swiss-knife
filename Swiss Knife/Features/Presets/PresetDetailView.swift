@@ -67,7 +67,7 @@ struct PresetDetailView: View {
             }
         }
         .destructiveConfirmationCompat(
-            title: L("Удалить пресет?"),
+            title: L("Точно удалить пресет?"),
             message: "Файл пресета и вложенные в него копии шрифта, темы и обоев будут удалены. Системные настройки останутся как есть.",
             isPresented: $showDeleteConfirmation,
             destructiveTitle: L("Удалить"),

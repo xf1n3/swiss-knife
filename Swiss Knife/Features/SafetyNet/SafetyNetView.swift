@@ -38,7 +38,7 @@ struct SafetyNetView: View {
             safety.reload()
         }
         .destructiveConfirmationCompat(
-            title: L("Откатить все изменения?"),
+            title: L("Точно откатить все изменения?"),
             message: "Будут восстановлены оригиналы всех системных файлов из самых ранних снимков Safety Net, а созданные модификациями файлы будут удалены. После отката рекомендуется выполнить Respring.",
             isPresented: $showRollbackAllConfirmation,
             destructiveTitle: L("Откатить всё"),
@@ -438,7 +438,7 @@ struct SafetySnapshotDetailView: View {
             safety.reload()
         }
         .destructiveConfirmationCompat(
-            title: L("Откатить этот снимок?"),
+            title: L("Точно откатить этот снимок?"),
             message: "Файлы из снимка будут возвращены к состоянию до операции. После отката рекомендуется выполнить Respring.",
             isPresented: $showRestoreConfirmation,
             destructiveTitle: L("Откатить"),
@@ -454,7 +454,7 @@ struct SafetySnapshotDetailView: View {
             }
         )
         .destructiveConfirmationCompat(
-            title: L("Удалить снимок?"),
+            title: L("Точно удалить снимок?"),
             message: "Резервные копии этого снимка будут удалены без восстановления файлов.",
             isPresented: $showDeleteConfirmation,
             destructiveTitle: L("Удалить"),
